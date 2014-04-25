@@ -1,4 +1,4 @@
-1. There are two notions of class "name" - an IRI, and a browser text aka display name
+1. There are two notions of class "name" - an IRI (an IRI is [just a Unicode URI][iri]), and a browser text aka display name
 (user-visible name :: arbitrary text)
 
 2. The IRI is intrinsic to the class, whereas the browser text is specified with an rdfs:label property (there is literally a triple in the ontology, eg `class_iri --[rdfs:label]--> dog`)
@@ -25,3 +25,9 @@ In the upper right hand corner, there is an option for the user to control two a
 
 7. So programmatically speaking, the IRI that is created for a class depends on the settings above.
 
+## See also
+
+1. [2014-03-26 discussion on names][thread-2014-03-26]
+
+[iri]: http://en.wikipedia.org/wiki/Internationalized_Resource_Identifier
+[thread-2014-03-26]: https://mailman.stanford.edu/pipermail/protege-dev/2014-March/000077.html
