@@ -21,7 +21,7 @@ abandon in the editor.
 6. There *is* a way for users to specify the desired IRI for a new class.
 In the upper right hand corner, there is an option for the user to control two aspects of IRI creation: the root IRI (eg. `http://webprotege.stanford.edu/`), and the basename that comes after it (either computed by eg hashing, or taken from the browser text)
 
-![IRI control](https://mailman.stanford.edu/pipermail/protege-dev/attachments/20140326/b677cb58/attachment-0001.png)
+    ![IRI control](https://mailman.stanford.edu/pipermail/protege-dev/attachments/20140326/b677cb58/attachment-0001.png)
 
 7. So programmatically speaking, the IRI that is created for a class depends on the settings above.
 
