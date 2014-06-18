@@ -1,0 +1,41 @@
+<p style="padding:0; margin:0; font-size:1.9em; font-weight:bold; word-spacing:-2px;">WebProtege Developer's Guide</p>
+
+
+__TOC__
+
+
+'''Go to the old [[WebProtege1.0DevelopersGuide| WebProtege (release 1.0) Developer's Guide]].'''
+
+'''Return to main [[WebProtege|WebProtégé page]]'''
+
+
+
+== A Word of Warning ==
+
+'''The WebProtege internals are still under a lot of development, so we advise you not to develop against it just yet.'''
+
+
+== Source code and building ==
+
+The WebProtege source code is available on GitHub at [http://github.com/protegeproject/webprotege http://github.com/protegeproject/webprotege]. You can clone the repository using the following command:
+
+<pre><nowiki>
+git clone http://github.com/protegeproject/webprotege
+</nowiki></pre>
+
+The instructions for building and running WebProtege are available in the Readme.txt [http://github.com/protegeproject/webprotege/blob/master/readme.txt] file.
+
+
+== Implement your own WebProtege tab or portlet ==
+
+Please see the [[WebProtegeImplementationGuide|WebProtege Implementation Guide]] for instructions on how the implement your own WebProtege components.
+
+
+== Resources ==
+
+Please check the [[WebProtegeAdminGuide|WebProtege Administrative Guide]] for more configuration options.
+
+
+'''Go back to [[WebProtege|WebProtégé main page]].'''
+
+[[Category:WebProtege documentation]]
