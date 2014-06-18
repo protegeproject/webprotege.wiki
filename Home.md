@@ -1,6 +1,7 @@
 ## Main Topics
 
 * [Names](Names) - browser text vs IRIs, how do we name things in WebProtege?
+* [Portlets](Portlets) - Portlets are the main type of pluggable user interface components in WebProtégé.
 
 ## License
 
