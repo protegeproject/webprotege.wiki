@@ -1,5 +1,3 @@
-## WebProtégé Wiki
-
 ## Main Topics
 
 Some informal high level developer doc culled from the mailing list discussions
