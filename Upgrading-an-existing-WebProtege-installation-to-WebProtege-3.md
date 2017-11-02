@@ -1,0 +1,9 @@
+This page describes how to upgrade an existing WebProtege installation (e.g. 2.6.0) to WebProtege 3.0.0.
+
+Before proceeding with the upgrade process we recommend that you back up your existing WebProtege installation.  The upgrade process will modify both the WebProtege **data directory** and the contents of the **```webprotege```** database in MongoDB.  You should back up both of these items.  The data directory can be backed up by copying it to another location (note that you should do this regularly anyway!).  Options for backing up a MongoDB database may be found [here](https://docs.mongodb.com/manual/core/backups/)
+
+## Steps to upgrade WebProtege.
+
+1. Stop tomcat.
+2. Download the WebProtege upgrade tool.
+3. Run the WebProtege upgrade tool by typing ```java -jar upgrade-wcebprotege.jar```
