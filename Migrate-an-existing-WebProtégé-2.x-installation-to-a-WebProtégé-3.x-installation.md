@@ -7,7 +7,7 @@ Before proceeding with the upgrade process we recommend that you back up your ex
 ## Migration steps
 
 1. Stop tomcat (the servlet container that you use to run WebProtege)
-2. Download the WebProtege migration tool from here.
+2. Download the WebProtege migration, ```migrate-webprotege.jar``` tool from here.
 3. Open a terminal and ```cd``` into the directory containing the ```migrated-webprotege.jar``` file that you just downloaded.
 3. Run the migration tool by typing ```java -jar migrate-webprotege.jar <OPTIONS>```.
 
