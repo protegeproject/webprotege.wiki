@@ -6,6 +6,6 @@ Before proceeding with the upgrade process we recommend that you back up your ex
 
 ## Steps to migrate an existing WebProtege installation to a WebProtege 3.0.0 installation
 
-1. Stop tomcat.
-2. Download the WebProtege upgrade tool.
+1. Stop tomcat (the servlet container that you use to run WebProtege)
+2. Download the WebProtege upgrade tool from here.
 3. Run the WebProtege upgrade tool by typing ```java -jar upgrade-wcebprotege.jar```
