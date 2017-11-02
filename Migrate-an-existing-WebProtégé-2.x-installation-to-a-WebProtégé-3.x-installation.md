@@ -8,4 +8,11 @@ Before proceeding with the upgrade process we recommend that you back up your ex
 
 1. Stop tomcat (the servlet container that you use to run WebProtege)
 2. Download the WebProtege migration tool from here.
-3. Run the migration tool by typing ```java -jar upgrade-wcebprotege.jar```
+3. The migration tool can be run by typing ```java -jar migrate-webprotege.jar``` in a terminal.  The migration tool supports the following options, however only the ```-d``` (WebProtege database name) and the ```-w``` (data directory path) options are required.
+```
+ -d,--database <arg>         WebProtege database name
+ -h,--mongo-host <arg>       Mongo DB host name e.g. localhost or
+                             my.server.com
+ -p,--mongo-port <arg>       Mongo DB port
+ -w,--data-directory <arg>   The WebProtege data directory path
+```
