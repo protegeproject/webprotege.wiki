@@ -11,13 +11,16 @@ Before proceeding with the upgrade process we recommend that you back up your ex
 3. Run the migration tool by typing ```java -jar migrate-webprotege.jar <OPTIONS>``` (this assumes that the working directory contains the ```migrate-webprotege.jar``` file).
 
     The migration tool supports the following options, however only the ```-d``` (WebProtege database name) and the ```-w``` (data directory path) options are required.
-```
+    
+    ```
  -d,--database <arg>         WebProtege database name
  -h,--mongo-host <arg>       Mongo DB host name e.g. localhost or
                              my.server.com
  -p,--mongo-port <arg>       Mongo DB port
  -w,--data-directory <arg>   The WebProtege data directory path
 ```
-For example, using the _default data directory _and _default database name_ "webprotege" the migration would be run by typing
+    For example, using the _default data directory _and _default database name_ "webprotege" the migration would be run by typing
 
-```java -jar migrate-webprotege.jar -d "webprotege" -w /data/webprotege```
+    ```java -jar migrate-webprotege.jar -d "webprotege" -w /data/webprotege```
+
+5. The migration tool should run, printing out its progress as it goes.  Once the tool finishes the migration you are ready to replace the previous webprotege.war file with the war file for webprotege 3.0.0
