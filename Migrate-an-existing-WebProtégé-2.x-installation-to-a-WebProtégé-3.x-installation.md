@@ -2,7 +2,7 @@ This page describes how to migrate an existing WebProtege 2.x installation (e.g.
 
 ## Before you perform the migration
 
-Before proceeding with the upgrade process we recommend that you back up your existing WebProtege installation.  The upgrade process will modify both the WebProtege **data directory** and the contents of the **```webprotege```** database in MongoDB.  You should back up both of these items.  The data directory can be backed up by copying it to another location (note that you should do this regularly anyway!).  Options for backing up a MongoDB database may be found [here].(https://docs.mongodb.com/manual/core/backups/)
+Before proceeding with the upgrade process we recommend that you back up your existing WebProtege installation.  The upgrade process will modify both the WebProtege **data directory** and the contents of the **```webprotege```** database in MongoDB.  You should back up both of these items.  The data directory can be backed up by copying it to another location (note that you should do this regularly anyway!).  Options for backing up a MongoDB database may be found [here](https://docs.mongodb.com/manual/core/backups/).
 
 ## Migration steps
 
