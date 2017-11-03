@@ -66,7 +66,7 @@ WebProtege writes various information to various log files when it is running.  
 4. Rename the downloaded war file to ```webprotege.war```
 5. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  
 6. Start Tomcat.
-7. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://localhost:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
+7. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://your.server.address:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
 
 ### Bootstrap WebProtege with an Admin Account
 
@@ -80,4 +80,13 @@ WebProtege writes various information to various log files when it is running.  
 
 4. Follow the setup tool instructions in the terminal.
 
-### Configure the WebProtege Application
+### Edit the WebProtege Settings
+
+1. Open a web browser and enter the ```#admin``` page URL into the browser.  For example,
+
+    ```url
+    https://your.server.address:8080/webprotege#admin
+    ```
+
+2. On the 
+
