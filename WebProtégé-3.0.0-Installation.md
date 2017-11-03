@@ -82,7 +82,7 @@ WebProtege writes various information to various log files when it is running.  
 
 ### Edit the WebProtege Settings
 
-1. Open a web browser and enter the URL for the WebProtege ```#admin``` page into the browser.  For example, assuming that your WebProtege installation can be accessed at ```https://your.server``` on port ```8080```, the URL of the admin page is:
+1. Open a web browser and enter the URL for the WebProtege ```#admin``` page into the browser.  For example, assuming that your server address is ```https://your.server``` and Tomcat is running on port ```8080```, the URL of the admin page is:
 
     ```url
     https://your.server:8080/webprotege#admin
