@@ -22,8 +22,12 @@ _**Important:** If you have an existing WebProtege 2.x installation *you will ne
 
 ### Create the WebProtege logs directory (recommended)
 
-1. Create the directory ```/var/logs/webprotege``` 
-2. Ensure that the directory has the appropriate permissions so that it can be written to by the user that tomcat runs under.
+WebProtege writes various information to various log files when it is running.  The default location for these log files is the directory ```/var/log/webprotege```.  You should therefore create this directory and ensure that Tomcat can write to it.
+
+1. Create the directory ```/var/log/webprotege``` 
+2. Ensure that the directory has the appropriate permissions so that Tomcat can _write_ to it.
+
+If you wish to use a different log files directory then can specify the location in the webprotege.properties file as described below.
 
 ### Create the WebProtege config directory (recommended)
 
