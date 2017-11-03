@@ -11,7 +11,7 @@ You can find installation and setup instructions for these components at their r
 
 ## Set up the necessary directories for WebProtege
 
-### Create the WebProtege data directory (required)
+### Create the WebProtege data directory
 
 WebProtege requires a directory, that we call the _data directory_ to store its data in.  This data directory _must_ exist prior to starting WebProtege.  You can create the data directory anywhere on your system that is readable/writeable by Tomcat.  By default, WebProtege expects the data directory to be ```/srv/webprotege```.  It is important that the data directory has the appropriate permissions so that Tomcat can _read_ from it and _write_ to it.
 
@@ -39,34 +39,32 @@ By default, both of these configuration files are embedded in the WebProtege war
     ```
 
     Note that the default value for the data directory property is ```/srv/webprotege```.  If you created the data directory in this location then you do not need to change this property.
-4. Ensure that the ```webprotege.properties``` file can be read by Tomcat (or your particular servlet container). 
+4. Ensure that the ```webprotege.properties``` file can be read by Tomcat. 
 5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from here and modify the various properties as appropriate for your installation.
 6. Ensure that the ```mail.properties``` file can be read Tomcat.
 
 ### Create the WebProtege logs directory
 
-
 WebProtege writes various information to various log files when it is running.  The default location for these log files is the directory ```/var/log/webprotege```.  You should therefore create this directory and ensure that Tomcat can write to it.
 
-1. Create the directory ```/var/log/webprotege```.  If you wish to use a different directory for the WebProtege log files then you can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
+1. Create the directory ```/var/log/webprotege```.  If you want to use a different directory for the WebProtege log files then you can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
 
     ```properties
     logs.directory=/var/log/webprotege
     ```
-2. Ensure that the directory has the appropriate permissions so that Tomcat can _write_ to it.
+2. Ensure that the logs directory has the appropriate permissions so that Tomcat can _write_ to it.
 
 ## Install WebProtege
 
 ### Install the WebProtege 3.0.0 application files
 
-1.  Make sure that tomcat is stopped.
-2.  Delete the ```webprotege``` directory and the ```webprotege.war``` file, both of which are contained in the tomcat webapps directory.
-3. Ensure that tomcat is stopped and that the tomcat webapps directory does not contain any webprotege files.
-4. Download the WebProtege 3.0.0 war file.
-5. Rename the downloaded war file to ```web protege.war```
-6. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file is readable by the user that tomcat runs under.  
-7. Start tomcat.
-8. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://localhost:8080/webprotege```.
+1.  Make sure that Tomcat is stopped.
+2.  Remove any previous WebProtege installations: In the Tomcat ```webapps``` directory, delete any existing ```webprotege.war``` file and any existing ```webprotege``` directory.
+3. Download the WebProtege 3.0.0 war file.
+4. Rename the downloaded war file to ```webprotege.war```
+5. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  
+6. Start Tomcat.
+7. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://localhost:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
 
 ### Bootstrap WebProtege with an Admin Account
 
