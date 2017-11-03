@@ -1,6 +1,6 @@
 This page describes how to install a brand new version of WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  We prefer that you use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu, however, we realize that this is not possible in all cases.
 
-## Prerequisites 
+# Prerequisites 
 
 WebProtege requires the following software components to be installed:
 
@@ -8,6 +8,8 @@ WebProtege requires the following software components to be installed:
 - [MongoDB](https://www.mongodb.com).  Installation instructions can be found [here](https://docs.mongodb.com/manual/installation/).
 
 You can find installation and setup instructions for these components at their respective websites by following the links above.  You need to make sure that the MongoDB database server is running prior to performing the setup below.
+
+# Installation Instructions
 
 ## Set up the necessary directories for WebProtege
 
