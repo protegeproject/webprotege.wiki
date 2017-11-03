@@ -36,7 +36,7 @@ By default, both of these configuration files are embedded in the WebProtege war
 
     ```properties
     data.directory=/srv/webprotege
-   ```
+    ```
 
     Note that the default value for the data directory property is ```/srv/webprotege```.  If you created the data directory in this location then you do not need to change this property.
 4. Ensure that the ```webprotege.properties``` file can be read by Tomcat (or your particular servlet container). 
