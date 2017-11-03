@@ -1,0 +1,36 @@
+This page describes how to install a brand new version of WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  End users should, ideally, use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu.
+
+## Migrate your previous WebProtege 2.x installation
+
+If you have an existing WebProtege 2.x installation you will need to migrate the data that is stored by WebProtege to the new backend format.  To do this you should follow the [migration instructions here](https://github.com/protegeproject/webprotege/wiki/Migrate-an-existing-WebProtégé-2.x-installation-to-a-WebProtégé-3.x-installation).
+
+## Delete your previous WebProtege application files
+
+1.  Make sure that tomcat is stopped.
+2.  Delete the ```web protege``` directory and the ```web protege.war``` file, both of which are contained in the tomcat webapps directory.
+
+## Install the WebProtege 3.0.0 application files
+
+1. Ensure that tomcat is stopped and that the tomcat webapps directory does not contain any webprotege files.
+2. Download the WebProtege 3.0.0 war file.
+3. Rename the downloaded war file to ```web protege.war```
+4. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file is readable by the user that tomcat runs under.  
+
+## Create the WebProtege config directory
+
+1. Create the directory ```/etc/webprotege```
+2. Ensure that the directory has the appropriate permissions so that it can be read by the user that tomcat runs under.
+3. Create a copy of the ```webprotege.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```webprotege.properties``` file from [here]().
+4. Ensure that the ```webprotege.properties``` file can be read by the user that tomcat runs under.
+5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from [here]()
+6. Ensure that the ```mail.properties``` file can be read by the user that tomcat runs under.
+
+
+## Create the WebProtege logs directory
+
+1. Create the directory ```/var/logs/webprotege``` 
+2. Ensure that the directory has the appropriate permissions so that it can be written to by the user that tomcat runs under.
+
+## Bootstrap WebProtege with an Admin Account
+
+## Configure the WebProtege Application
