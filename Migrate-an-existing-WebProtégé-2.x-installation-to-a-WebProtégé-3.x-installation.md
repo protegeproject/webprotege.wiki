@@ -6,7 +6,7 @@ Before proceeding with the migration we recommend that you back up your existing
 
 ## Migration steps
 
-1. Stop tomcat (the servlet container that you use to run WebProtege)
+1. Stop tomcat (the servlet container that you use to run WebProtege).
 2. Download the WebProtege migration tool, ```migrate-webprotege.jar```, from here.
 3. Open a terminal and ```cd``` into the directory containing the ```migrated-webprotege.jar``` file that you just downloaded.
 3. Run the migration tool by typing ```java -jar migrate-webprotege.jar <OPTIONS>```.
@@ -25,4 +25,4 @@ Before proceeding with the migration we recommend that you back up your existing
 
     ```java -jar migrate-webprotege.jar -d "webprotege" -w /data/webprotege```
 
-5. The migration tool should run, printing out its progress as it goes.  Once the tool finishes the migration you are ready to replace the previous webprotege.war file with the war file for webprotege 3.0.0
+5. The migration tool should run, printing out its progress as it goes.  Once the tool finishes the migration you are ready to replace the previous webprotege.war file with the war file for webprotege 3.0.0.
