@@ -66,7 +66,7 @@ WebProtege writes various information to various log files when it is running.  
 4. Rename the downloaded war file to ```webprotege.war```
 5. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  
 6. Start Tomcat.
-7. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://your.server.address:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
+7. Ensure that WebProtege is running by opening a Web browser and navigating to the WebProtege home page.  If your server is accessed at ```https://my.server.address``` and Tomcat is running on port 8080, then the WebProtege home page will be located at ```https://my.server.address:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
 
 ### Bootstrap WebProtege with an Admin Account
 
@@ -82,16 +82,28 @@ WebProtege writes various information to various log files when it is running.  
 
 ### Edit the WebProtege Settings
 
-1. Open a web browser and enter the URL for the WebProtege home page into the browser.  For example, assuming that your server address is ```https://your.server``` and Tomcat is running on port ```8080```, the URL of the WebProtege home page is:
+1. Open a web browser and enter the URL for the WebProtege home page into the browser.  For example, assuming that your server is accessed at ```https://my.server.address``` and Tomcat is running on port ```8080```, the URL of the WebProtege home page is:
 
     ```url
-    https://your.server:8080/webprotege
+    https://my.server.address:8080/webprotege
     ```
 
 2. Sign in using the admin account that you created as part of the setup above.
 3. Once you have signed in, navigate to the admin page at the URL obtained by appending ```#admin``` to the URL of the WebProtege home page.  For example,
 
     ```url
-    https://your.server:8080/webprotege#admin
+    https://my.server.address:8080/webprotege#admin
     ```
+4. On the **Main Settings** tab, specify an email address where critical system notifications can be sent to.
+5. On the **Main Settings** tab, specify the various URL components of the URL that is used to access your WebProtege installation:
+    1. Specify the scheme users use to access your WebProtege installation (either ```http``` or ```https```).
+    2. Specify the host name that users use to access your WebProtege installation (e.g. ```my.server.address```)
+    3. Specify the port that users use to access your WebProtege installation (e.g. 8080)
+    4. Specify the path that users use to access WebProtege e.g. (/webprotege)
+6. On the **Global Permissions** tab,
+    1. Specify whether you want account creation enabled.
+    2. Specify whether you want project creation enabled.
+    3. Specify whether you want project upload enabled and optionally specify a max file size.
+    4. Specify whether you want email notifications enabled.
 
+    Note that if you disable account creation users will not be able to create their own accounts.  If you choose to do this then you will need to first enable account creation so that you can create accounts for them and then disable it thereafter.
