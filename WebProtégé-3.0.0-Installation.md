@@ -70,6 +70,14 @@ WebProtege writes various information to various log files when it is running.  
 
 ### Bootstrap WebProtege with an Admin Account
 
-1.  Download the WebProtege setup tool from [here]().
+1. Download the [WebProtege setup tool]().
+2. In a terminal, set the working directory to the location of the setup tool that you just downloaded.
+3. Enter the following command into the terminal:
+    
+    ```bash
+    java -cp webprotege-lib.jar edu.stanford.bmir.protege.web.server.cmdline.SetupTools
+    ```
+
+4. Follow the setup tool instructions in the terminal.
 
 ### Configure the WebProtege Application
