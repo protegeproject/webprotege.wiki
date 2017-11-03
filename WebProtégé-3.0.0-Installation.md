@@ -24,7 +24,7 @@ WebProtege has two configuration files:
 - **webprotege.properties**.  This file contains critical settings such as the path to the data directory and database connection information.
 - **mail.properties**.  This file contains mail server settings that WebProtege will use for sending out email notifications to users.
 
-By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files, adjust the settings as necessary for your installation, and place them in the ```/etc/webprotege``` directory on your system.  WebProtege will check for these configuration files in this location before using the embedded default configuration files.
+By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various properties as necessary for your installation.  To do this, follow the steps below:
 
 1. Create the directory ```/etc/webprotege```
 2. Ensure that the directory has the appropriate permissions so that it can be read by Tomcat (or your particular servlet container).
