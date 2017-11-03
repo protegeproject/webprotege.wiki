@@ -23,6 +23,8 @@ Before proceeding with the migration we recommend that you back up your existing
     
     For example, if your current WebProtege installation uses the _default_ database name (webprotege) and the _default_ data directory (/data/webprotege) the migration would be run by typing:
 
-    ```java -jar migrate-webprotege.jar -d "webprotege" -w /data/webprotege```
+    ```bash
+    java -jar migrate-webprotege.jar -d "webprotege" -w /data/webprotege
+    ```
 
 5. The migration tool should run, printing out its progress as it goes.  Once the tool finishes the migration you are ready to replace the previous webprotege.war file with the war file for webprotege 3.0.0.
