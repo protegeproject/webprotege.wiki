@@ -9,10 +9,10 @@ Before proceeding with the migration we recommend that you back up your existing
 1. Stop tomcat (the servlet container that you use to run WebProtege).
 2. Download the WebProtege migration tool, **migrate-webprotege.jar**, from here.
 3. Open a terminal and change the working directory to the directory containing the migrated-webprotege.jar file that you just downloaded.
-3. Run the migration tool.  To do this you type,
+3. Run the migration tool.  To do this, type the command below, replacing ```<Options>``` with the options documented below.  Depending on the size of projects in your WebProtege installation you may need to alter the maximum memory (using the ```-Xmx``` flag) that should be made available to Java.
 
     ```bash
-    java -jar migrate-webprotege.jar <OPTIONS>
+    java -Xmx2000M -jar migrate-webprotege.jar <OPTIONS>
     ```
 
     The migration tool supports the following options, however only the ```-d``` (WebProtege database name) and the ```-w``` (data directory path) options are required.
