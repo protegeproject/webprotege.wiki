@@ -50,7 +50,8 @@ WebProtege writes various information to various log files when it is running.  
 1. Create the directory ```/var/log/webprotege```
 2. Ensure that the directory has the appropriate permissions so that Tomcat can _write_ to it.
 
-If you wish to use a different directory for the WebProtege log files then can specify the location in the webprotege.properties configuration file using the ```logs.directory``` property.  For example,
+If you wish to use a different directory for the WebProtege log files then can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
+
 
     ```properties
     logs.directory=/var/log/webprotege
