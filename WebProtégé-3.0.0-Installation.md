@@ -1,14 +1,23 @@
-This page describes how to install a brand new version of WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  End users should, ideally, use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu.
+This page describes how to install a brand new version of WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  We prefer that you use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu, however, we realize that this is not possible in all cases.
 
-## Set up the necessary WebProtege directories
+## Prerequisites 
 
-### Create or migrate the WebProtege data directory
+WebProtege requires the following software components to be installed:
+
+- [Tomcat](https://tomcat.apache.org), or some other servlet container.
+- [MongoDB](https://www.mongodb.com).  Installation instructions can be found [here](https://docs.mongodb.com/manual/installation/).
+
+You can find installation and setup instructions for these components at their respective websites by following the links above.
+
+## Set up the necessary directories for WebProtege
+
+### Create the WebProtege data directory (required)
 
 WebProtege requires a directory to store its data in.  You can create this anywhere on your system that is readable by the user that tomcat runs under, however we recommend that you use a system standard such as ```/srv/webprotege```.  It is important that the data directory has the appropriate permissions so that tomcat can write to it.
 
 If you have an existing WebProtege 2.x installation *you will need to migrate the data that is stored by WebProtege to the new backend format*.  To do this you should follow the [migration instructions here](https://github.com/protegeproject/webprotege/wiki/Migrate-an-existing-WebProtégé-2.x-installation-to-a-WebProtégé-3.x-installation).
 
-### Create the WebProtege config directory
+### Create the WebProtege config directory (recommended)
 
 1. Create the directory ```/etc/webprotege```
 2. Ensure that the directory has the appropriate permissions so that it can be read by the user that tomcat runs under.
