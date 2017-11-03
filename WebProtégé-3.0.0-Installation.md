@@ -40,22 +40,20 @@ By default, both of these configuration files are embedded in the WebProtege war
 
     Note that the default value for the data directory property is ```/srv/webprotege```.  If you created the data directory in this location then you do not need to change this property.
 4. Ensure that the ```webprotege.properties``` file can be read by Tomcat (or your particular servlet container). 
-5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from [here]() and modify the various properties as appropriate for your installation.
+5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from here and modify the various properties as appropriate for your installation.
 6. Ensure that the ```mail.properties``` file can be read Tomcat.
 
 ### Create the WebProtege logs directory
 
+
 WebProtege writes various information to various log files when it is running.  The default location for these log files is the directory ```/var/log/webprotege```.  You should therefore create this directory and ensure that Tomcat can write to it.
 
-1. Create the directory ```/var/log/webprotege```
-2. Ensure that the directory has the appropriate permissions so that Tomcat can _write_ to it.
-
-If you wish to use a different directory for the WebProtege log files then can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
-
+1. Create the directory ```/var/log/webprotege```.  If you wish to use a different directory for the WebProtege log files then you can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
 
     ```properties
     logs.directory=/var/log/webprotege
     ```
+2. Ensure that the directory has the appropriate permissions so that Tomcat can _write_ to it.
 
 ## Install WebProtege
 
