@@ -1,8 +1,8 @@
-This page describes how to migrate an existing WebProtege 2.x installation (e.g. 2.6.0) to a WebProtege 3.x installation.  A WebProtege 3.x war file cannot simply be "dropped in" as a replacement for previous versions of WebProtege because the backend storage mechanisms are not compatible.  To preserve existing data (projects, discussion threads etc.) you need to run the WebProtege migration tool.
+This page describes how to migrate an existing WebProtege 2.x installation (e.g. 2.6.0) to a WebProtege 3.x installation.  A WebProtege 3.x .war file cannot simply be "dropped in" as a replacement for previous versions of WebProtege because the backend storage mechanisms are not compatible.  To preserve existing data (projects, project settings, discussion threads etc.) you need to run the WebProtege migration tool.
 
 ## Before you perform the migration
 
-Before proceeding with the migration we recommend that you back up your existing WebProtege installation.  The upgrade process will modify both the WebProtege **data directory** and the contents of the **webprotege** database in MongoDB.  You should back up both of these items.  The data directory can be backed up by copying it to another location (note that you should do this regularly anyway!).  Options for backing up a MongoDB database may be found [here](https://docs.mongodb.com/manual/core/backups/).
+Before proceeding with the migration we recommend that you back up your existing WebProtege installation.  The upgrade process will modify both the WebProtege **data directory** and the contents of the **webprotege** database in MongoDB.  You should therefore back up both of these items.  The data directory can be backed up by copying it to another location (note that you should do this regularly anyway!).  Options for backing up a MongoDB database may be found [here](https://docs.mongodb.com/manual/core/backups/).
 
 ## Migration steps
 
