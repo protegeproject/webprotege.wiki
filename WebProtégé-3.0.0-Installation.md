@@ -13,7 +13,10 @@ You can find installation and setup instructions for these components at their r
 
 ### Create the WebProtege data directory (required)
 
-WebProtege requires a directory, that we call the _data directory_ to store its data in.  This data directory _must_ exist prior to starting WebProtege.  You can create the data directory anywhere on your system that is readable/writeable by Tomcat.  By default, WebProtege expects the data directory to be ```/srv/webprotege```.  It is important that the data directory has the appropriate permissions so that Tomcat can _read_ and _write_ to it.
+WebProtege requires a directory, that we call the _data directory_ to store its data in.  This data directory _must_ exist prior to starting WebProtege.  You can create the data directory anywhere on your system that is readable/writeable by Tomcat.  By default, WebProtege expects the data directory to be ```/srv/webprotege```.  It is important that the data directory has the appropriate permissions so that Tomcat can _read_ from it and _write_ to it.
+
+1. Create the data directory on your system.  We recommend you use the standard location, ```/srv/webprotege```.
+2. Ensure that the data directory that you've created has the appropriate permissions so that Tomcat can read from the directory and write to the directory.
 
 _If you have an existing WebProtege 2.x installation *you will need to migrate the data that is stored by WebProtege to the new backend format*.  To do this you should follow the [WebProtege 2.x migration instructions](https://github.com/protegeproject/webprotege/wiki/Migrate-an-existing-WebProtégé-2.x-installation-to-a-WebProtégé-3.x-installation) before going any futher._
 
