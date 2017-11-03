@@ -4,10 +4,10 @@ This page describes how to install a brand new version of WebProtege 3.0.0.  Ple
 
 WebProtege requires the following software components to be installed:
 
-- [Tomcat](https://tomcat.apache.org), or some other servlet container.
+- [Tomcat](https://tomcat.apache.org), or some other servlet container.  In the setup instructions that follow, we refer to "Tomcat" as the servlet container.
 - [MongoDB](https://www.mongodb.com).  Installation instructions can be found [here](https://docs.mongodb.com/manual/installation/).
 
-You can find installation and setup instructions for these components at their respective websites by following the links above.
+You can find installation and setup instructions for these components at their respective websites by following the links above.  You need to make sure that the MongoDB database server is running prior to performing the setup below.
 
 ## Set up the necessary directories for WebProtege
 
@@ -27,10 +27,10 @@ WebProtege has two configuration files:
 - **webprotege.properties**.  This file contains critical settings such as the path to the data directory and database connection information.
 - **mail.properties**.  This file contains mail server settings that WebProtege will use for sending out email notifications to users.
 
-By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various properties as necessary for your installation.  To do this, follow the steps below:
+By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various properties contained within them as necessary for your installation.  To do this, follow the steps below:
 
-1. Create the directory ```/etc/webprotege```
-2. Ensure that the directory has the appropriate permissions so that it can be read by Tomcat (or your particular servlet container).
+1. Create the directory ```/etc/webprotege``` to hold the WebProtege configuration files.
+2. Ensure that this directory has the appropriate permissions so that it can be read by Tomcat.
 3. Create a copy of the ```webprotege.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```webprotege.properties``` file from [here]() and modify the various properties as appropriate for your installation.
 4. In ```web protege.properties``` you should set the ```data.directory``` property to point to the WebProtege data directory on you installation (the directory that you created in the steps above).  The default value for this property is ```/srv/webprotege```.
 4. Ensure that the ```webprotege.properties``` file can be read by Tomcat (or your particular servlet container). 
