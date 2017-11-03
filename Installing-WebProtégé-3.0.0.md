@@ -19,20 +19,16 @@ If you have an existing WebProtege 2.x installation you will need to migrate the
 1. Create the directory ```/var/logs/webprotege``` 
 2. Ensure that the directory has the appropriate permissions so that it can be written to by the user that tomcat runs under.
 
-### Delete your previous WebProtege application files
-
-1.  Make sure that tomcat is stopped.
-2.  Delete the ```web protege``` directory and the ```web protege.war``` file, both of which are contained in the tomcat webapps directory.
-
-
 ### Install the WebProtege 3.0.0 application files
 
-1. Ensure that tomcat is stopped and that the tomcat webapps directory does not contain any webprotege files.
-2. Download the WebProtege 3.0.0 war file.
-3. Rename the downloaded war file to ```web protege.war```
-4. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file is readable by the user that tomcat runs under.  
-5. Start tomcat.
-6. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://localhost:8080/webprotege```.
+1.  Make sure that tomcat is stopped.
+2.  Delete the ```webprotege``` directory and the ```webprotege.war``` file, both of which are contained in the tomcat webapps directory.
+3. Ensure that tomcat is stopped and that the tomcat webapps directory does not contain any webprotege files.
+4. Download the WebProtege 3.0.0 war file.
+5. Rename the downloaded war file to ```web protege.war```
+6. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file is readable by the user that tomcat runs under.  
+7. Start tomcat.
+8. Ensure that WebProtege is running by opening a Web browser and navigating to ```https://localhost:8080/webprotege```.
 
 ### Bootstrap WebProtege with an Admin Account
 
