@@ -2,7 +2,7 @@ This page describes how to install a brand new version of WebProtege 3.0.0.  Ple
 
 # Prerequisites 
 
-WebProtege requires the following software components to be installed:
+WebProtege is a Java WebApp. The following software components need to be installed to run WebProtege:
 
 - [Tomcat](https://tomcat.apache.org), or some other servlet container.  In the setup instructions that follow, we refer to "Tomcat" as the servlet container.
 - [MongoDB](https://www.mongodb.com).  Installation instructions can be found [here](https://docs.mongodb.com/manual/installation/).
@@ -58,7 +58,7 @@ WebProtege writes various information to various log files when it is running.  
 
 ## Install and Setup WebProtege
 
-### Install the WebProtege 3.0.0 application files
+### Install the WebProtege WebApp
 
 1.  Make sure that Tomcat is stopped.
 2.  Remove any previous WebProtege installations: In the Tomcat ```webapps``` directory, delete any existing ```webprotege.war``` file and any existing ```webprotege``` directory.
