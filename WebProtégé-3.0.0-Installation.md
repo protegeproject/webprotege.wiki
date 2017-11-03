@@ -9,6 +9,8 @@ WebProtege requires the following software components to be installed:
 
 You can find installation and setup instructions for these components at their respective websites by following the links above.
 
+In what follows we assume that you have the basic skills to create directories and set file permissions on your platform.
+
 ## Set up the necessary directories for WebProtege
 
 ### Create the WebProtege data directory (required)
