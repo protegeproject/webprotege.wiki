@@ -56,7 +56,7 @@ WebProtege writes various information to various log files when it is running.  
     ```
 2. Ensure that the logs directory has the appropriate permissions so that Tomcat can _write_ to it.
 
-## Install WebProtege
+## Install and Setup WebProtege
 
 ### Install the WebProtege 3.0.0 application files
 
