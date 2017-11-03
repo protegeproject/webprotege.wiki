@@ -36,12 +36,12 @@ WebProtege has two configuration files:
 - **webprotege.properties**.  This file contains critical settings such as the path to the data directory and database connection information.
 - **mail.properties**.  This file contains mail server settings that WebProtege will use for sending out email notifications to users.
 
-By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various properties contained within them as necessary for your installation.  To do this, follow the steps below:
+By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various configuration properties as necessary for your installation.  To do this, follow the steps below:
 
 1. Create the directory ```/etc/webprotege``` to hold the WebProtege configuration files.
-2. Ensure that this directory has the appropriate permissions so that it can be read by Tomcat.
+2. Ensure that this directory has the appropriate permissions so that it can be _read_ by Tomcat.
 3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/webprotege.properties) file inside ```/etc/webprotege```.
-4. In ```web protege.properties``` you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation (the directory that you created in the steps above).  The default value for this property is ```/srv/webprotege```.  If you created the data directory in this location then you do not need to change this property.
+4. In ```web protege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation (the directory that you created in the steps above).  Note that the default value for this property is ```/srv/webprotege```.  If you created the data directory in this location then you do not need to change this property.
 4. Ensure that the ```webprotege.properties``` file can be read by Tomcat (or your particular servlet container). 
 5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from [here]() and modify the various properties as appropriate for your installation.
 6. Ensure that the ```mail.properties``` file can be read Tomcat.
