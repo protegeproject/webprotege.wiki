@@ -19,6 +19,13 @@ If you have an existing WebProtege 2.x installation *you will need to migrate th
 
 ### Create the WebProtege config directory (recommended)
 
+WebProtege has two configuration files: 
+
+- **webprotege.properties** containing critical settings such as the path to the data directory and database connection information.
+- **mail.properties** containing mail server settings that WebProtege will use for sending out email notifications to users.
+
+By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files, adjust the settings as necessary for your installation, and place them in the ```/etc/webprotege``` directory on your system.  WebProtege will check for these configuration files in this location before using the embedded default configuration files.
+
 1. Create the directory ```/etc/webprotege```
 2. Ensure that the directory has the appropriate permissions so that it can be read by the user that tomcat runs under.
 3. Create a copy of the ```webprotege.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```webprotege.properties``` file from [here]().
@@ -27,7 +34,7 @@ If you have an existing WebProtege 2.x installation *you will need to migrate th
 6. Ensure that the ```mail.properties``` file can be read by the user that tomcat runs under.
 
 
-### Create the WebProtege logs directory
+### Create the WebProtege logs directory (recommended)
 
 1. Create the directory ```/var/logs/webprotege``` 
 2. Ensure that the directory has the appropriate permissions so that it can be written to by the user that tomcat runs under.
