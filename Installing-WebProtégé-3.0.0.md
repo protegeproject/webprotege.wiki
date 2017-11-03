@@ -1,6 +1,10 @@
 This page describes how to install a brand new version of WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  End users should, ideally, use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu.
 
-### Migrate your previous WebProtege 2.x installation
+## Create the necessary directories
+
+### Create the WebProtege data directory
+
+WebProtege requires a directory to store its data in.  You can create this anywhere on your system that is readable by the user that tomcat runs under. 
 
 If you have an existing WebProtege 2.x installation you will need to migrate the data that is stored by WebProtege to the new backend format.  To do this you should follow the [migration instructions here](https://github.com/protegeproject/webprotege/wiki/Migrate-an-existing-WebProtégé-2.x-installation-to-a-WebProtégé-3.x-installation).
 
@@ -18,6 +22,8 @@ If you have an existing WebProtege 2.x installation you will need to migrate the
 
 1. Create the directory ```/var/logs/webprotege``` 
 2. Ensure that the directory has the appropriate permissions so that it can be written to by the user that tomcat runs under.
+
+## Install WebProtege
 
 ### Install the WebProtege 3.0.0 application files
 
