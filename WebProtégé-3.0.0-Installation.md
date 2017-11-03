@@ -78,15 +78,20 @@ WebProtege writes various information to various log files when it is running.  
     java -cp webprotege-lib.jar edu.stanford.bmir.protege.web.server.cmdline.SetupTools
     ```
 
-4. Follow the setup tool instructions in the terminal.
+4. Follow the setup tool instructions in the terminal.  As part of the setup process you will be prompted to create an admin account.  You need the admin user name and password that you enter in the steps that follow, so remember these details!
 
 ### Edit the WebProtege Settings
 
-1. Open a web browser and enter the URL for the WebProtege ```#admin``` page into the browser.  For example, assuming that your server address is ```https://your.server``` and Tomcat is running on port ```8080```, the URL of the admin page is:
+1. Open a web browser and enter the URL for the WebProtege home page into the browser.  For example, assuming that your server address is ```https://your.server``` and Tomcat is running on port ```8080```, the URL of the WebProtege home page is:
+
+    ```url
+    https://your.server:8080/webprotege
+    ```
+
+2. Sign in using the admin account that you created as part of the setup above.
+3. Once you have signed in, navigate to the admin page at the URL obtained by appending ```#admin``` to the URL of the WebProtege home page.  For example,
 
     ```url
     https://your.server:8080/webprotege#admin
     ```
-
-2. On the admin page select the 
 
