@@ -36,7 +36,7 @@ By default, both of these configuration files are embedded in the WebProtege war
 1. Create the directory ```/etc/webprotege``` to hold the WebProtege configuration files.
 2. Ensure that this directory has the appropriate permissions so that it can be _read_ by Tomcat.
 3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/webprotege.properties) file inside ```/etc/webprotege```.
-4. In ```web protege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation. For example,
+4. In ```webprotege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation. For example,
 
     ```properties
     data.directory=/srv/webprotege
