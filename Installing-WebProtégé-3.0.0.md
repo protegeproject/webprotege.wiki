@@ -1,6 +1,6 @@
 This page describes how to install a brand new version of WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  End users should, ideally, use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu.
 
-## Create the necessary directories or migrate existing data
+## Set up the necessary WebProtege directories
 
 ### Create or migrate the WebProtege data directory
 
