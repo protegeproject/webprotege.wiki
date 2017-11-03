@@ -2,11 +2,11 @@ This page describes how to install a brand new version of WebProtege 3.0.0.  Ple
 
 ## Create the necessary directories or migrate existing data
 
-### Create the WebProtege data directory
+### Create or migrate the WebProtege data directory
 
 WebProtege requires a directory to store its data in.  You can create this anywhere on your system that is readable by the user that tomcat runs under, however we recommend that you use a system standard such as ```/srv/webprotege```.
 
-### Migrate existing WebProtege 2.x data
+**Migrating existing WebProtege 2.x data**
 
 If you have an existing WebProtege 2.x installation you will need to migrate the data that is stored by WebProtege to the new backend format.  To do this you should follow the [migration instructions here](https://github.com/protegeproject/webprotege/wiki/Migrate-an-existing-WebProtégé-2.x-installation-to-a-WebProtégé-3.x-installation).
 
