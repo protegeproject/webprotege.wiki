@@ -15,10 +15,10 @@ Before proceeding with the migration we recommend that you back up your existing
     
     ```
      -d,--database <arg>         WebProtege database name
+     -w,--data-directory <arg>   The WebProtege data directory path
      -h,--mongo-host <arg>       Mongo DB host name e.g. localhost or
                                  my.server.com
      -p,--mongo-port <arg>       Mongo DB port
-     -w,--data-directory <arg>   The WebProtege data directory path
     ```
     
     For example, if your current WebProtege installation uses the _default_ database name (webprotege) and the _default_ data directory (/data/webprotege) the migration would be run by typing:
