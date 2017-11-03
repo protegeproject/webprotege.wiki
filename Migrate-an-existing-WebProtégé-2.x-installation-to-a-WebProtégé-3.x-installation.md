@@ -16,7 +16,7 @@ Before proceeding with the migration we recommend that you back up your existing
     ```
      -d,--database <arg>         WebProtege database name
      -h,--mongo-host <arg>       Mongo DB host name e.g. localhost or
-                             my.server.com
+                                 my.server.com
      -p,--mongo-port <arg>       Mongo DB port
      -w,--data-directory <arg>   The WebProtege data directory path
     ```
