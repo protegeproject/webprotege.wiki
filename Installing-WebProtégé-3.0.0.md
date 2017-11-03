@@ -4,11 +4,6 @@ This page describes how to install a brand new version of WebProtege 3.0.0.  Ple
 
 If you have an existing WebProtege 2.x installation you will need to migrate the data that is stored by WebProtege to the new backend format.  To do this you should follow the [migration instructions here](https://github.com/protegeproject/webprotege/wiki/Migrate-an-existing-WebProtégé-2.x-installation-to-a-WebProtégé-3.x-installation).
 
-### Delete your previous WebProtege application files
-
-1.  Make sure that tomcat is stopped.
-2.  Delete the ```web protege``` directory and the ```web protege.war``` file, both of which are contained in the tomcat webapps directory.
-
 ### Create the WebProtege config directory
 
 1. Create the directory ```/etc/webprotege```
@@ -23,6 +18,12 @@ If you have an existing WebProtege 2.x installation you will need to migrate the
 
 1. Create the directory ```/var/logs/webprotege``` 
 2. Ensure that the directory has the appropriate permissions so that it can be written to by the user that tomcat runs under.
+
+### Delete your previous WebProtege application files
+
+1.  Make sure that tomcat is stopped.
+2.  Delete the ```web protege``` directory and the ```web protege.war``` file, both of which are contained in the tomcat webapps directory.
+
 
 ### Install the WebProtege 3.0.0 application files
 
