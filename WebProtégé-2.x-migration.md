@@ -13,7 +13,7 @@ Before proceeding with the migration we recommend that you back up your existing
 
     The migration tool supports the following options, however only the ```-d``` (WebProtege database name) and the ```-w``` (data directory path) options are required.
     
-    ```
+    ```bash
      -d,--database <arg>         WebProtege database name
      -w,--data-directory <arg>   The WebProtege data directory path
      -h,--mongo-host <arg>       Mongo DB host name e.g. localhost or
