@@ -9,6 +9,8 @@ WebProtege is a Java WebApp. The following software components need to be instal
 
 You can find installation and setup instructions for these components at their respective websites by following the links above.  You need to make sure that the MongoDB database server is running prior to performing the setup below.
 
+**Important:** You should make sure that your servlet container is running in a JVM with the file encoding set to UTF-8. This should be specified as a command line argument when starting the servlet container i.e. -Dfile.encoding=UTF-8.
+
 # Installation Instructions
 
 ## Set up the necessary directories for WebProtege
