@@ -33,28 +33,34 @@ WebProtege has two configuration files:
 
 By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various configuration properties as necessary for your installation.  To do this, follow the steps below:
 
-1. Create the directory ```/etc/webprotege``` to hold the WebProtege configuration files.
+1. Create the directory to hold the WebProtege configuration files.  On Linux/Unix/MacOS this should be ```/etc/webprotege```.  On Windows this should be ```C:\ProgramData\WebProtege```.
 2. Ensure that this directory has the appropriate permissions so that it can be _read_ by Tomcat.
-3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/webprotege.properties) file inside ```/etc/webprotege```.
-4. In ```webprotege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation. For example,
+3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/webprotege.properties) file inside this configuration directory.
+4. In the ```webprotege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation. For example, on Linux/Unix/MacOS,
 
     ```properties
     data.directory=/srv/webprotege
     ```
 
-    Note that the default value for the data directory property is ```/srv/webprotege```.  If you created the data directory in this location then you do not need to change this property.
+    or on Windows,
+
+    ```
+    data.directory=C:\srv\webprotege
+    ```
+
+    Note that the default value for the data directory property is ```/srv/webprotege``` on Linux/Unix/MacOS and ```C:\srv\webprotege``` on Windows.  If you created the data directory in this location then you do not need to change this property.
 4. Ensure that the ```webprotege.properties``` file can be read by Tomcat. 
-5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from here and modify the various properties as appropriate for your installation.
+5. Create a copy of the ```mail.properties``` file inside ```/etc/webprotege```.  You can copy the contents of the default ```mail.properties``` file from here and modify the various properties as appropriate for your installation.  The ```mail.properties``` file supports the standard [SMTP email configuration properties](https://javaee.github.io/javamail/docs/api/com/sun/mail/smtp/package-summary.html) used by Java.
 6. Ensure that the ```mail.properties``` file can be read Tomcat.
 
 ### Create the WebProtege logs directory
 
-WebProtege writes various information to various log files when it is running.  The default location for these log files is the directory ```/var/log/webprotege```.  You should therefore create this directory and ensure that Tomcat can write to it.
+WebProtege writes various information to various log files when it is running.  The default location for these log files is the directory ```/var/log/webprotege``` on Linux/Unix/MacOS and ```C:\ProgramData\WebProtege\Logs``` on Windows.  You should therefore create the appropriate directory for your platform and ensure that Tomcat can write to it.
 
-1. Create the directory ```/var/log/webprotege```.  If you want to use a different directory for the WebProtege log files then you can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
+1. Create the directory ```/var/log/webprotege``` if you are using Linux/Unix/MacOS or ```C:\ProgramData\WebProtege\Logs``` if you are using Windows.  If you want to use a different directory for the WebProtege log files then you can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
 
     ```properties
-    logs.directory=/var/log/webprotege
+    logs.directory=/logs/webprotegelogs
     ```
 2. Ensure that the logs directory has the appropriate permissions so that Tomcat can _write_ to it.
 
@@ -62,11 +68,11 @@ WebProtege writes various information to various log files when it is running.  
 
 ### Install the WebProtege WebApp
 
-1.  Make sure that Tomcat is stopped.
+1.  **Make sure that Tomcat is stopped**.
 2.  Remove any previous WebProtege installations: In the Tomcat ```webapps``` directory, delete any existing ```webprotege.war``` file and any existing ```webprotege``` directory.
 3. Download the WebProtege 3.0.0 war file.
 4. Rename the downloaded war file to ```webprotege.war```
-5. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  
+5. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  _**Important:** You MUST not have more than one version of WebProtege installed in the webapps directory._
 6. Start Tomcat.
 7. Ensure that WebProtege is running by opening a Web browser and navigating to the WebProtege home page.  If your server is accessed at ```https://my.server.address``` and Tomcat is running on port 8080, then the WebProtege home page will be located at ```https://my.server.address:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
 
