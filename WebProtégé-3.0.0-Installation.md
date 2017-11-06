@@ -58,11 +58,7 @@ By default, both of these configuration files are embedded in the WebProtege war
 
 WebProtege writes various information to various log files when it is running.  The default location for these log files is the directory ```/var/log/webprotege``` on Linux/Unix/MacOS and ```C:\ProgramData\WebProtege\Logs``` on Windows.  You should therefore create the appropriate directory for your platform and ensure that Tomcat can write to it.
 
-1. Create the directory ```/var/log/webprotege``` if you are using Linux/Unix/MacOS or ```C:\ProgramData\WebProtege\Logs``` if you are using Windows.  If you want to use a different directory for the WebProtege log files then you can specify the location in the webprotege.properties configuration file using the _logs.directory_ property.  For example,
-
-    ```properties
-    logs.directory=/logs/webprotegelogs
-    ```
+1. Create the directory ```/var/log/webprotege``` if you are using Linux/Unix/MacOS or ```C:\ProgramData\WebProtege\Logs``` if you are using Windows.
 2. Ensure that the logs directory has the appropriate permissions so that Tomcat can _write_ to it.
 
 ## Install and Setup WebProtege
