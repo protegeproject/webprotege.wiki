@@ -69,7 +69,7 @@ WebProtege writes various information to various log files when it is running.  
 2.  Remove any previous WebProtege installations: In the Tomcat ```webapps``` directory, delete any existing ```webprotege.war``` file and any existing ```webprotege``` directory.
 3. Download the WebProtege 3.0.0 war file.
 4. Rename the downloaded war file to ```webprotege.war```
-5. Copy the ```webprotege.war``` file to the tomcat webapps directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  _**Important:** You MUST not have more than one version of WebProtege installed in the webapps directory._
+5. Copy the ```webprotege.war``` file to the tomcat ```webapps``` directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  _**Important:** You MUST not have more than one version of WebProtege installed in the ```webapps``` directory._
 6. Start Tomcat.
 7. Ensure that WebProtege is running by opening a Web browser and navigating to the WebProtege home page.  If your server is accessed at ```https://my.server.address``` and Tomcat is running on port 8080, then the WebProtege home page will be located at ```https://my.server.address:8080/webprotege```.  If there are any problems with missing directories or file permissions then an error page will be displayed.  Otherwise the login page for WebProtege will be displayed.
 
