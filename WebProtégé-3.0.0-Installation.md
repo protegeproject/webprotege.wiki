@@ -45,7 +45,7 @@ By default, both of these configuration files are embedded in the WebProtege war
 
     or on Windows,
 
-    ```
+    ```properties
     data.directory=C:\srv\webprotege
     ```
 
