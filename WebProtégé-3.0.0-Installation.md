@@ -88,7 +88,7 @@ WebProtege writes various information to various log files when it is running.  
 
 ### Bootstrap WebProtege with an Admin Account
 
-1. Download the [WebProtege setup tool]().
+1. Download the [WebProtege Command Line Tool]().
 2. In a terminal, set the working directory to the location of the setup tool that you just downloaded.
 3. Enter the following command into the terminal:
 
