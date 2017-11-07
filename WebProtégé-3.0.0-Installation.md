@@ -1,5 +1,18 @@
 This page describes how to install WebProtege 3.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtege.  We prefer that you use the Stanford hosted version of WebProtege at http://webprotege.stanford.edu, however, we realize that this is not possible in all cases and so we make WebProtege available for local installations.  The instructions that follow assume familiarity with basic system admin tasks such as creating directories, setting file permissions etc.
 
+# Contents
+
+   * [Prerequisites](WebProtégé-3.0.0-Installation.md#prerequisites)
+   * [Installation Instructions](WebProtégé-3.0.0-Installation.md#installation-instructions)
+      * [Set up the necessary directories for WebProtege](WebProtégé-3.0.0-Installation.md#set-up-the-necessary-directories-for-webprotege)
+         * [Create the WebProtege data directory](WebProtégé-3.0.0-Installation.md#create-the-webprotege-data-directory)
+         * [Create the WebProtege config directory](WebProtégé-3.0.0-Installation.md#create-the-webprotege-config-directory)
+         * [Create the WebProtege logs directory](WebProtégé-3.0.0-Installation.md#create-the-webprotege-logs-directory)
+      * [Install and Setup WebProtege](WebProtégé-3.0.0-Installation.md#install-and-setup-webprotege)
+         * [Install the WebProtege WebApp](WebProtégé-3.0.0-Installation.md#install-the-webprotege-webapp)
+         * [Bootstrap WebProtege with an Admin Account](WebProtégé-3.0.0-Installation.md#bootstrap-webprotege-with-an-admin-account)
+         * [Edit the WebProtege Settings](WebProtégé-3.0.0-Installation.md#edit-the-webprotege-settings)
+
 # Prerequisites 
 
 WebProtege is a Java WebApp. The following software components need to be installed to run WebProtege:
