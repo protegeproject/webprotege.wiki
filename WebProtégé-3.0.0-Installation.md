@@ -112,8 +112,8 @@ WebProtege writes various information to various log files when it is running.  
     ```url
     https://my.server.address:8080/webprotege#admin
     ```
-4. On the **Main Settings** tab, specify an email address where critical system notifications can be sent to.
-5. On the **Main Settings** tab, specify the various URL components of the URL that is used to access your WebProtege installation:
+4. On the **Main Settings** tab, specify an email address where critical system notifications can be sent to in the _System notification email address_ field.
+5. On the **Main Settings** tab, specify the various URL components of the URL that is used to access your WebProtege installation.  These details are used to compose URLs in email notifications that WebProtege sends out to users.  The URL components should therefore reflect the URL of the public URL for your WebProtege installation. 
     1. Specify the scheme users use to access your WebProtege installation (either ```http``` or ```https```).
     2. Specify the host name that users use to access your WebProtege installation (e.g. ```my.server.address```)
     3. Specify the port that users use to access your WebProtege installation (e.g. 8080)
