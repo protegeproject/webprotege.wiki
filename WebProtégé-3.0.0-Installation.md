@@ -89,14 +89,14 @@ WebProtege writes various information to various log files when it is running.  
 ### Bootstrap WebProtege with an Admin Account
 
 1. Download the [WebProtege Command Line Tool]().
-2. In a terminal, set the working directory to the location of the setup tool that you just downloaded.
+2. In a terminal, set the working directory to the location of the ```webprotege-cli.jar``` file that you just downloaded.
 3. Enter the following command into the terminal:
 
     ```bash
-    java -jar webprotege-lib.jar create-admin-account
+    java -jar webprotege-cli.jar create-admin-account
     ```
 
-4. Follow the setup tool instructions in the terminal.  As part of the setup process you will be prompted to create an admin account.  You need the admin user name and password that you enter in the steps that follow, so remember these details!
+4. Follow the setup tool instructions in the terminal.  You will be asked to provide a user name and password for the admin account.  You need this user name and password later on, so remember these details!
 
 ### Edit the WebProtege Settings
 
