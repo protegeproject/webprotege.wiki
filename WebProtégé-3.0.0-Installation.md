@@ -116,8 +116,8 @@ WebProtege writes various information to various log files when it is running.  
 5. On the **Main Settings** tab, specify the various URL components of the URL that is used to access your WebProtege installation.  These details are used to compose user facing URLs in email notifications that WebProtege sends out to users.  **The URL components should therefore reflect the public URL of your WebProtege installation**.
     1. Specify the scheme users use to access your WebProtege installation (either ```http``` or ```https```).
     2. Specify the host name that users use to access your WebProtege installation (e.g. ```my.server.address```)
-    3. Specify the port that users use to access your WebProtege installation (e.g. 8080)
-    4. Specify the path that users use to access WebProtege (e.g. /webprotege)
+    3. Specify the port that users use to access your WebProtege installation (e.g. 8080).  Note that the port number is optional.
+    4. Specify the path that users use to access WebProtege (e.g. /webprotege).  Note that the path is optional.
 6. On the **Global Permissions** tab,
     1. Specify whether you want account creation enabled.
     2. Specify whether you want project creation enabled.
