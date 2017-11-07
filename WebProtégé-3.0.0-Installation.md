@@ -13,7 +13,7 @@ This page describes how to install WebProtege 3.0.0.  Please note that these ins
          * [Bootstrap WebProtege with an Admin Account](WebProtégé-3.0.0-Installation.md#bootstrap-webprotege-with-an-admin-account)
          * [Edit the WebProtege Settings](WebProtégé-3.0.0-Installation.md#edit-the-webprotege-settings)
 
-# Prerequisites 
+# Prerequisites
 
 WebProtege is a Java WebApp. The following software components need to be installed to run WebProtege:
 
@@ -40,7 +40,7 @@ _**Important:** If you have an existing WebProtege 2.x installation *you will ne
 
 ### Create the WebProtege config directory
 
-WebProtege has two configuration files: 
+WebProtege has two configuration files:
 
 - **webprotege.properties**.  This file contains critical settings such as the path to the data directory and database connection information.
 - **mail.properties**.  This file contains mail server settings that WebProtege will use for sending out email notifications to users.
@@ -63,7 +63,7 @@ By default, both of these configuration files are embedded in the WebProtege war
     ```
 
     Note that the default value for the data directory property is ```/srv/webprotege``` on Linux/Unix/MacOS and ```C:\srv\webprotege``` on Windows.  If you created the data directory in this location then you do not need to change this property.
-4. Ensure that the ```webprotege.properties``` file can be read by Tomcat. 
+4. Ensure that the ```webprotege.properties``` file can be read by Tomcat.
 5. Create a copy of the ```mail.properties``` file inside the configuration directory that you created.  You can copy the contents of the default [mail.properties](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/mail.properties) file and modify the various properties as appropriate for your installation.  The ```mail.properties``` file supports the standard [SMTP email configuration properties](https://javaee.github.io/javamail/docs/api/com/sun/mail/smtp/package-summary.html) used by Java.
 6. Ensure that the ```mail.properties``` file can be read Tomcat.
 
@@ -91,9 +91,9 @@ WebProtege writes various information to various log files when it is running.  
 1. Download the [WebProtege setup tool]().
 2. In a terminal, set the working directory to the location of the setup tool that you just downloaded.
 3. Enter the following command into the terminal:
-    
+
     ```bash
-    java -cp webprotege-lib.jar edu.stanford.bmir.protege.web.server.cmdline.SetupTools
+    java -jar webprotege-lib.jar create-admin-account
     ```
 
 4. Follow the setup tool instructions in the terminal.  As part of the setup process you will be prompted to create an admin account.  You need the admin user name and password that you enter in the steps that follow, so remember these details!
