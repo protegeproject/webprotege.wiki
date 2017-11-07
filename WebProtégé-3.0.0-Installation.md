@@ -96,7 +96,7 @@ WebProtege writes various information to various log files when it is running.  
     java -jar webprotege-cli.jar create-admin-account
     ```
 
-4. Follow the setup tool instructions in the terminal.  You will be asked to provide a user name and password for the admin account.  You need this user name and password later on, so remember these details!
+4. Follow the setup tool instructions in the terminal.  You will be asked to provide a user name and password for the admin account.  **You need this user name and password later on, so remember these details!**
 
 ### Edit the WebProtege Settings
 
