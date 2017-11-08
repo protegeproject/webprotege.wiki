@@ -123,5 +123,4 @@ WebProtege writes various information to various log files when it is running.  
     2. Specify whether you want project creation enabled.
     3. Specify whether you want project upload enabled and optionally specify a max file size.
     4. Specify whether you want email notifications enabled.
-
-    Note that if you disable account creation users will not be able to create their own accounts.  If you choose to do this then you will need to first enable account creation so that you can create accounts for them and then disable it thereafter.
+7. Press the _Apply_ button to save the settings.
