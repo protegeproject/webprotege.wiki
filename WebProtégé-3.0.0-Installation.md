@@ -47,7 +47,7 @@ WebProtege has two configuration files:
 
 By default, both of these configuration files are embedded in the WebProtege war file (in the ```WEB-INF/classes``` directory) and will be read from there.  However, we _strongly_ recommend that you make copies of these files and adjust the various configuration properties as necessary for your installation.  To do this, follow the steps below:
 
-1. Create the directory to hold the WebProtege configuration files.  On Linux/Unix/MacOS this should be ```/etc/webprotege```.  On Windows this should be ```C:\ProgramData\WebProtege```.
+1. Create the directory to hold the WebProtege configuration files.  On Linux/Unix/MacOS this should be ```/etc/webprotege```.  On Windows this should be ```C:\ProgramData\WebProtege``` (note that the ```ProgramData``` directory is a hidden directory).
 2. Ensure that this directory has the appropriate permissions so that it can be _read_ by Tomcat.
 3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/webprotege.properties) file inside this configuration directory.
 4. In the ```webprotege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtege data directory for your installation. For example, on Linux/Unix/MacOS,
@@ -59,7 +59,7 @@ By default, both of these configuration files are embedded in the WebProtege war
     or on Windows,
 
     ```properties
-    data.directory=C:\srv\webprotege
+    data.directory=C:\\srv\\webprotege
     ```
 
     Note that the default value for the data directory property is ```/srv/webprotege``` on Linux/Unix/MacOS and ```C:\srv\webprotege``` on Windows.  If you created the data directory in this location then you do not need to change this property.
