@@ -2,7 +2,7 @@ This page describes how to migrate an existing WebProtégé 2.x installation (e.
 
 ## Before you perform the migration
 
-Before proceeding with the migration we recommend that you back up your existing WebProtégé installation.  The upgrade process will modify both the WebProtégé **data directory** and the contents of the **webprotege** database in MongoDB.  You should therefore back up both of these items.  The data directory can be backed up by copying it to another location (note that you should do this regularly anyway!).  Options for backing up a MongoDB database may be found [here](https://docs.mongodb.com/manual/core/backups/).
+Before proceeding with the migration we recommend that you back up your existing WebProtégé installation.  You can do this by following the [WebProtégé back up instructions](https://github.com/protegeproject/webprotege/wiki/WebProtégé-Back-Up-Instructions).
 
 ## Migration steps
 
@@ -18,11 +18,11 @@ Before proceeding with the migration we recommend that you back up your existing
     The migration tool supports the following options, however only the ```-d``` (WebProtégé database name) and the ```-w``` (data directory path) options are required.
     
     ```bash
-     -d,--database <arg>         WebProtégé database name 
+     -d,--database <arg>         WebProtégé database name in MongoDB
      -w,--data-directory <arg>   The WebProtégé data directory path
-     -h,--mongo-host <arg>       Mongo DB host name e.g. localhost or
+     -h,--mongo-host <arg>       MongoDB host name e.g. localhost or
                                  my.server.com
-     -p,--mongo-port <arg>       Mongo DB port
+     -p,--mongo-port <arg>       MongoDB port
     ```
     
     For example, if your current WebProtégé installation uses the _default_ database name (`webprotege`) and the _default_ data directory (`/data/webprotege`) the migration would be run by typing:
