@@ -107,10 +107,10 @@ WebProtégé writes various information to various log files when it is running.
     ```
 
 2. Sign in using the admin account that you created as part of the setup above.
-3. Once you have signed in, navigate to the admin page at the URL obtained by appending ```#admin``` to the URL of the WebProtégé home page.  For example,
+3. Once you have signed in, navigate to the application settings page at the URL obtained by appending ```#application/settings``` to the URL of the WebProtégé home page.  For example,
 
     ```url
-    https://my.server.address:8080/webprotege#admin
+    https://my.server.address:8080/webprotege#application/settings
     ```
 4. On the **Main Settings** tab, specify an email address where critical system notifications can be sent to in the _System notification email address_ field.
 5. On the **Main Settings** tab, specify the various URL components of the URL that is used to access your WebProtégé installation.  These details are used to compose user facing URLs in email notifications that WebProtégé sends out to users.  **The URL components should therefore reflect the public URL of your WebProtégé installation**.
