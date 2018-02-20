@@ -4,14 +4,14 @@ This page describes how to install WebProtégé 3.0.0.  Please note that these i
 
    * [Prerequisites](WebProtégé-3.0.0-Installation#prerequisites)
    * [Installation Instructions](WebProtégé-3.0.0-Installation#installation-instructions)
-      * [Set up the necessary directories for WebProtégé](WebProtégé-3.0.0-Installation#set-up-the-necessary-directories-for-webprotege)
+      * [Set up the necessary directories for WebProtégé](WebProtégé-3.0.0-Installation#set-up-the-necessary-directories-for-webprotégé)
          * [Create the WebProtégé data directory](WebProtégé-3.0.0-Installation#create-the-webprotege-data-directory)
          * [Create the WebProtégé config directory](WebProtégé-3.0.0-Installation#create-the-webprotege-config-directory)
          * [Create the WebProtégé logs directory](WebProtégé-3.0.0-Installation#create-the-webprotege-logs-directory)
       * [Install and Setup WebProtégé](WebProtégé-3.0.0-Installation#install-and-setup-webprotege)
          * [Install the WebProtégé WebApp](WebProtégé-3.0.0-Installation#install-the-webprotege-webapp)
          * [Bootstrap WebProtégé with an Admin Account](WebProtégé-3.0.0-Installation#bootstrap-webprotege-with-an-admin-account)
-         * [Edit the WebProtégé Settings](WebProtégé-3.0.0-Installation#edit-the-webprotege-settings)
+         * [Edit the WebProtégé Settings](WebProtégé-3.0.0-Installation#edit-the-webprotégé-settings)
 
 # Prerequisites
 
