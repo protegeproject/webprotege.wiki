@@ -88,7 +88,7 @@ WebProtégé writes various information to various log files when it is running.
 
 ### Bootstrap WebProtégé with an Admin Account
 
-1. Download the [WebProtégé Command Line Tool](https://github.com/protegeproject/webprotege/releases/download/untagged-50b59ee71c20411db3c1/webprotege-3.0.0-cli.jar).
+1. Download the [WebProtégé Command Line Tool](https://github.com/protegeproject/webprotege/releases/download/v3.0.0/webprotege-3.0.0-cli.jar).
 2. In a terminal, set the working directory to the location of the ```webprotege-cli.jar``` file that you just downloaded.
 3. Enter the following command into the terminal:
 
