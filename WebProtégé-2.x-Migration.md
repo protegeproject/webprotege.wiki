@@ -7,7 +7,7 @@ Before proceeding with the migration we recommend that you back up your existing
 ## Migration steps
 
 1. **Stop tomcat (the servlet container that you use to run WebProtégé)**.
-2. Download the WebProtégé migration tool, **migrate-webprotege.jar**, from here.
+2. Download the WebProtégé migration tool, [**migrate-webprotege.jar**](https://github.com/protegeproject/wp-migrator/releases/download/v2.0.0/migrate-webprotege.jar).
 3. Open a terminal and change the working directory to the directory containing the `migrate-webprotege.jar` file that you just downloaded.
 3. Run the migration tool.  To do this, type the command below, replacing ```<Options>``` with the options documented below.  Depending on the size of projects in your WebProtégé installation you may need to alter the maximum memory (using the ```-Xmx``` flag) that should be made available to Java.
 
