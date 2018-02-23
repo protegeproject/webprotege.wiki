@@ -1,5 +1,3 @@
-<header>
-Developers Doc: Reconfiguring WebProtégé with CSS
-============
-</header>
+# Reconfiguring WebProtégé with CSS (Developers Documentation)
+
 Testing hidden pages
