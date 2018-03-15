@@ -49,7 +49,7 @@ By default, both of these configuration files are embedded in the WebProtégé w
 
 1. Create the directory to hold the WebProtégé configuration files.  On Linux/Unix/MacOS this should be ```/etc/webprotege```.  On Windows this should be ```C:\ProgramData\WebProtege``` (note that the ```ProgramData``` directory is a hidden directory).
 2. Ensure that this directory has the appropriate permissions so that it can be _read_ by Tomcat.
-3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/webprotege.properties) file inside this configuration directory.
+3. Create a copy of the [```webprotege.properties```](https://github.com/protegeproject/webprotege/blob/master/webprotege-server-core/src/main/resources/webprotege.properties) file inside this configuration directory.
 4. In the ```webprotege.properties``` file you should adjust the various properties as appropriate for your installation.  In particular, you should ensure that the ```data.directory``` property is set to point to the WebProtégé data directory for your installation. For example, on Linux/Unix/MacOS,
 
     ```properties
