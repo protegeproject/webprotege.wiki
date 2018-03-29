@@ -19,11 +19,12 @@ WebProtégé is a Java WebApp. The following software components need to be inst
 
 - [Java 8](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html).
 - [Tomcat](https://tomcat.apache.org), or some other servlet container.  In the setup instructions that follow, we refer to "Tomcat" as the servlet container.  We require Tomcat 7, or higher.
-- [MongoDB](https://docs.mongodb.com/manual/installation/).
+- [MongoDB](https://docs.mongodb.com/manual/installation/). 
 
 You can find installation and setup instructions for these components at their respective websites by following the links above.  You need to make sure that the MongoDB database server is running prior to performing the setup below.
 
-**Important:** You should make sure that your servlet container is running in a JVM with the file encoding set to UTF-8. This should be specified as a command line argument when starting the servlet container i.e. ```-Dfile.encoding=UTF-8```.
+**Important:** You should make sure that your servlet container is running in a JVM with the file encoding set to UTF-8. The recommended way to do this in Tomcat is to edit setenv.sh (or setenv.bat) from your CATALINA_INSTALLATION_DIR/bin, and add the line:
+ ```export CATALINA_OPTS="$CATALINA_OPTS -Dfile.encoding=UTF-8"```. Alternatively, this can be specified as a command line argument when starting the servlet container i.e. ```-Dfile.encoding=UTF-8```.
 
 # Installation Instructions
 
