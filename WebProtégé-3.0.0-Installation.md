@@ -64,9 +64,9 @@ By default, both of these configuration files are embedded in the WebProtégé w
     ```
 
     Note that the default value for the data directory property is ```/srv/webprotege``` on Linux/Unix/MacOS and ```C:\srv\webprotege``` on Windows.  If you created the data directory in this location then you do not need to change this property.
-4. Ensure that the ```webprotege.properties``` file can be read by Tomcat.
-5. Create a copy of the [```mail.properties```](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/mail.properties) file inside the configuration directory that you created.  You can copy the contents of the default [mail.properties](https://github.com/protegeproject/webprotege/blob/master/src/main/resources/mail.properties) file and modify the various properties as appropriate for your installation.  The ```mail.properties``` file supports the standard [SMTP email configuration properties](https://javaee.github.io/javamail/docs/api/com/sun/mail/smtp/package-summary.html) used by Java.
-6. Ensure that the ```mail.properties``` file can be read Tomcat.
+4. Ensure that the ```webprotege.properties``` file can be _read_ by Tomcat.
+5. Create a copy of the [```mail.properties```](https://github.com/protegeproject/webprotege/blob/master/webprotege-server-core/src/main/resources/mail.properties) file inside the configuration directory that you created.  You can copy the contents of the default [mail.properties](https://github.com/protegeproject/webprotege/blob/master/webprotege-server-core/src/main/resources/mail.properties) file and modify the various properties as appropriate for your installation.  The ```mail.properties``` file supports the standard [SMTP email configuration properties](https://javaee.github.io/javamail/docs/api/com/sun/mail/smtp/package-summary.html) used by Java.
+6. Ensure that the ```mail.properties``` file can be _read_ Tomcat.
 
 ### Create the WebProtégé logs directory
 
