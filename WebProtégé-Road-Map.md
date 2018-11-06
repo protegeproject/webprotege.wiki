@@ -39,9 +39,6 @@ Users should be able to upload any ontology file or set of axioms and merge it i
 ### Better support for multiple ontology documents
 It should be easier to work with multiple ontology documents.  Move to a collection of documents rather than an imports closure of documents.<BR>
 
-### Small API for programmatic access
-Possible operations:  Add axioms, Remove axioms.<BR>
-
 ### OBO Style mixed hierarchy
 Showing “is-a” and “part of”<BR>
 
