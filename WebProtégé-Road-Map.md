@@ -1,6 +1,6 @@
-Below is a list of items on the WebProtégé road map. It is basically an unordered, non-prioritized, collection of items from our wish list, which we would like to see implemented at some point in the future in WebProtégé. It includes both items which we can implement in the context of our currently funded projects, but also items for which we still need to secure funding to allocate the appropriate resources to work on their implementation. <BR>
+Below is a list of items on the WebProtégé road map. It is basically an unordered, non-prioritized, collection of items from our wish list, which we would like to see implemented at some point in the future in WebProtégé. It includes both items which we can implement in the context of our currently funded projects, but also items for which we still need to secure funding, to allocate the appropriate resources to work on their implementation. <BR>
 <BR>
-If you see an item on this list that you would like to see implemented sooner rather than later, or you have other features in mind that would be important for your project, and you would like to provide support for that work, please contact the Protege team. Thank you.
+If you see an item on this list that you would like to see implemented sooner rather than later, or you have other features in mind that would be important for your project, and you would be interested in providing support for that work, please contact the Protégé team. Thank you!
 
 ## Current road map (last updated Nov 6, 2018)
 ### Continuous Integration
