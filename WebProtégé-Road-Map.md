@@ -3,8 +3,15 @@ Below is a list of items on the WebProtégé road map. It is basically an unorde
 If you see an item on this list that you would like to see implemented sooner rather than later, or you have other features in mind that would be important for your project, and you would be interested in providing support for that work, please contact the Protégé team. Thank you!
 
 ## Current road map (last updated Nov 6, 2018)
-### Continuous Integration
-* Runs checks either explicitly or after each edit.  For example:
+
+### Support for feature branches
+
+We would like to provide support for branching a project so that features and bugs can be worked on in isolation with the changes being merged back into the master branch.
+
+### Continuous Integration Style Checks
+
+We would like to provide a suite of tests that are commonly used in ontology development projects.  Checks would typically be run after a batch of edits.  Example tests and checks could include:
+
 * Check that each entity has a label and that it is spelled correctly.  
 * Check that there are labels for a set of languages.
 * Check that each entity has a textual definition.
@@ -19,10 +26,6 @@ If you see an item on this list that you would like to see implemented sooner ra
 * Check that multiple typing is not stated explicitly
 * Check that siblings are disjoint (or disjoint classes axioms are applied in a uniform manner)
 * Check that reasoning performance is maintained (or does not get significantly worse)
-
-
-### Integration with Slack<BR>
-Get slack notifications when comments are posted.  Consider other event types.  This is tied to the Webhooks functionality.<BR>
 
 ### Github Integration
 Integrate with GitHub Issues.  Consider integrating with GitHub repos for push/pull access.<BR>
@@ -68,6 +71,10 @@ Provide capabilities for:<BR>
 
 
 ## Completed items
+
+### Integration with Slack
+Get slack notifications when comments are posted.  Consider other event types.  This is tied to the Webhooks functionality.
+
 ### Webhooks
 Provide the ability to add notifications for certain events e.g. project change event, tag published etc.  Events are posted to specified URLs.  For inspiration see GitHub webhooks and Slack webhooks. Webhooks can be used to integrate WebProtégé with other apps.<BR>
 
