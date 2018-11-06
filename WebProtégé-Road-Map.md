@@ -51,13 +51,16 @@ Reimplement the forms mechanism using “native” GWT UI code and provide axiom
 ### Support for different source documents
 Users will be able to use other types of documents (e.g., spreadsheets, document outlines, JSON files) to edit the content of the ontology. A compile function will generate at request an ontology representation using some mapping language. The main source of the content will remain the source document, and the ontology representation will be generated on-the-fly.<BR>
 
+### Support for Dead Simple OWL Design Patterns
+Support transforming information entered in forms into OWL axioms using DOS-DPs
+
 ### Support for reasoning
 Support reasoning in WebProtégé. The reasoning will happen in the background, and users will be able to continue editing, while the reasoning is going on. The reasoner will be puggable and run as a separate service.<BR>
 
 ### Better integration with Protégé Desktop
 Users should be able to open an ontology from WebProtégé in Protégé desktop. It should be easy to upload/merge an ontology from Protégé desktop into WebProtégé.<BR>
 
-### Integration with BioPortal
+### Integration with BioPortal and other Ontology Repositories such as OLS
 Users should be able to open an ontology from BioPortal in WebProtégé. It should be easy to publish a certain (version of an) ontology in WebProtégé to BioPortal.<BR>
 
 ### Provide statistics or a dashboard for admin (and a restricted form of it to the public)
