@@ -2,7 +2,7 @@
 
 * [Names](Names) - browser text vs IRIs, how do we name things in WebProtege?
 * [Portlets](Portlets) - Portlets are the main type of pluggable user interface components in WebProtégé.
-* [Docker Deployment](https://github.com/protegeproject/webprotege/wiki/WebProtege-Deployment-via-Docker) - Deploying and running WebProtege via the Docker container.
+* [Docker Deployment](WebProtégé-Deployment-via-Docker) - Deploying and running WebProtege via the Docker container.
 
 ## License
 
