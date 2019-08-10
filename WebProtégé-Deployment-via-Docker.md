@@ -28,11 +28,19 @@ Download and install Docker Desktop which will include the Docker Compose. Follo
 3. Open Google Chrome (or any other Web browser) and go to [http://localhost:5000](http://localhost:5000) to open the WebProtégé login page.
 
 ## Completing the Initial Setup
-1. Enter this command in the Terminal to access the container in an interactive bash shell.
+1. Enter this command in the Terminal to list the running containers. Look for the name of the WebProtégé container (e.g., `webprotege_webprotege_1`)
+   ```bash
+   $ docker-compose ps
+            Name                       Command             State           Ports
+   --------------------------------------------------------------------------------------
+   webprotege_webprotege_1   catalina.sh run               Up      0.0.0.0:5000->8080/tcp
+   webprotege_wpmongo_1      docker-entrypoint.sh mongod   Up      27017/tcp
+   ```
+2. Enter the `docker exec` command along with the WebProtégé container name to access it in an interactive bash shell. For example:
    ```bash
    $ docker exec -it webprotege_webprotege_1 bash
    ```
-2. Set up an administrator account by executing the `webprotege-cli.jar` application from inside the container. Enter your chosen user name, email address and password to complete the setup.
+3. Set up an administrator account by executing the `webprotege-cli.jar` application from inside the container. Enter your chosen user name, email address and password to complete the setup.
    ```bash
    # java -jar /webprotege-cli.jar create-admin-account
    Please enter a user name for the administrator:
