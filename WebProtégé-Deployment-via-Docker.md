@@ -51,7 +51,7 @@ Download and install Docker Desktop which will include the Docker Compose. Follo
 3. Login to WebProtégé as an admin using the previously created credential and go to the application setting page by visiting [http://localhost:5000/#application/settings](http://localhost:5000/#application/settings)
 4. Fill out all the mandatory fields and select all the option items in the "Permission" section.
 
-WebProtégé is ready to serve ontology development services on the Web to many users!
+WebProtégé is ready to provide its services on the Web to many users!
 
 ### Acknowledgement
 Special thanks for [@Azolo](https://github.com/Azolo) for his contribution of writing the initial Dockerfile and his inputs in the forum discussion.
