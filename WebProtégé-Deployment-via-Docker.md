@@ -41,8 +41,8 @@ Download and install Docker Desktop which will include the Docker Compose. Follo
    $ docker exec -it webprotege_webprotege_1 bash
    ```
 3. Set up an administrator account by executing the `webprotege-cli.jar` application from inside the container. Enter your chosen user name, email address and password to complete the setup.
-   ```bash
-   # java -jar /webprotege-cli.jar create-admin-account
+   ```
+   java -jar /webprotege-cli.jar create-admin-account
    Please enter a user name for the administrator:
    Please enter an email address for the administrator:
    Please enter a password for the administrator account:
