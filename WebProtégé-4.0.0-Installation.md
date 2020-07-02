@@ -1,17 +1,17 @@
-This page describes how to install WebProtégé 4.0.0-beta-x.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtégé.  We prefer that you use the Stanford hosted version of WebProtégé at http://webprotege.stanford.edu, however, we realize that this is not possible in all cases and so we make WebProtégé available for local installations.  The instructions that follow assume familiarity with basic system admin tasks such as creating directories, setting file permissions etc.
+This page describes how to install WebProtégé 4.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtégé.  We prefer that you use the Stanford hosted version of WebProtégé at http://webprotege.stanford.edu, however, we realize that this is not possible in all cases and so we make WebProtégé available for local installations.  The instructions that follow assume familiarity with basic system admin tasks such as creating directories, setting file permissions etc.
 
 # Contents
 
-   * [Prerequisites](WebProtégé-4.0.0-beta-x-Installation#prerequisites)
-   * [Installation Instructions](WebProtégé-4.0.0-beta-x-Installation#installation-instructions)
+   * [Prerequisites](WebProtégé-4.0.0-Installation#prerequisites)
+   * [Installation Instructions](WebProtégé-4.0.0-Installation#installation-instructions)
       * [Set up the necessary directories for WebProtégé](WebProtégé-4.0.0-beta-x-Installation#set-up-the-necessary-directories-for-webprotégé)
-         * [Create the WebProtégé data directory](WebProtégé-4.0.0-beta-x-Installation#create-the-webprotégé-data-directory)
-         * [Create the WebProtégé config directory](WebProtégé-4.0.0-beta-x-Installation#create-the-webprotégé-config-directory)
-         * [Create the WebProtégé logs directory](WebProtégé-4.0.0-beta-x-Installation#create-the-webprotégé-logs-directory)
-      * [Install and Setup WebProtégé](WebProtégé-4.0.0-beta-x-Installation#install-and-setup-webprotégé)
-         * [Install the WebProtégé WebApp](WebProtégé-4.0.0-beta-x-Installation#install-the-webprotégé-webapp)
-         * [Bootstrap WebProtégé with an Admin Account](WebProtégé-4.0.0-beta-x-Installation#bootstrap-webprotégé-with-an-admin-account)
-         * [Edit the WebProtégé Settings](WebProtégé-4.0.0-beta-x-Installation#edit-the-webprotégé-settings)
+         * [Create the WebProtégé data directory](WebProtégé-4.0.0-Installation#create-the-webprotégé-data-directory)
+         * [Create the WebProtégé config directory](WebProtégé-4.0.0-Installation#create-the-webprotégé-config-directory)
+         * [Create the WebProtégé logs directory](WebProtégé-4.0.0-Installation#create-the-webprotégé-logs-directory)
+      * [Install and Setup WebProtégé](WebProtégé-4.0.0-Installation#install-and-setup-webprotégé)
+         * [Install the WebProtégé WebApp](WebProtégé-4.0.0-Installation#install-the-webprotégé-webapp)
+         * [Bootstrap WebProtégé with an Admin Account](WebProtégé-4.0.0-Installation#bootstrap-webprotégé-with-an-admin-account)
+         * [Edit the WebProtégé Settings](WebProtégé-4.0.0-Installation#edit-the-webprotégé-settings)
 
 # Prerequisites
 
