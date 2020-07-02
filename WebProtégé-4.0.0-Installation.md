@@ -4,7 +4,7 @@ This page describes how to install WebProtégé 4.0.0.  Please note that these i
 
    * [Prerequisites](WebProtégé-4.0.0-Installation#prerequisites)
    * [Installation Instructions](WebProtégé-4.0.0-Installation#installation-instructions)
-      * [Set up the necessary directories for WebProtégé](WebProtégé-4.0.0-beta-x-Installation#set-up-the-necessary-directories-for-webprotégé)
+      * [Set up the necessary directories for WebProtégé](WebProtégé-4.0.0-Installation#set-up-the-necessary-directories-for-webprotégé)
          * [Create the WebProtégé data directory](WebProtégé-4.0.0-Installation#create-the-webprotégé-data-directory)
          * [Create the WebProtégé config directory](WebProtégé-4.0.0-Installation#create-the-webprotégé-config-directory)
          * [Create the WebProtégé logs directory](WebProtégé-4.0.0-Installation#create-the-webprotégé-logs-directory)
@@ -81,7 +81,7 @@ WebProtégé writes various information to various log files when it is running.
 
 1.  **Make sure that Tomcat is stopped**.
 2.  Remove any previous WebProtégé installations: In the Tomcat ```webapps``` directory, delete any existing ```webprotege.war``` file and any existing ```webprotege``` directory.
-3. Download the WebProtégé 4.0.0-beta-x war file.
+3. Download the WebProtégé 4.0.0 war file.
 4. Rename the downloaded war file to ```webprotege.war```
 5. Copy the ```webprotege.war``` file to the tomcat ```webapps``` directory.  You must ensure that the ```webprotege.war``` file has the appropriate permissions so that it can be _read_ by Tomcat.  _**Important:** You MUST not have more than one version of WebProtégé installed in the ```webapps``` directory._
 6. Start Tomcat.
@@ -89,7 +89,7 @@ WebProtégé writes various information to various log files when it is running.
 
 ### Bootstrap WebProtégé with an Admin Account
 
-1. Download the [WebProtégé Command Line Tool](https://github.com/protegeproject/webprotege/releases/download/v4.0.0-beta-1/webprotege-4.0.0-beta-1-cli.jar).
+1. Download the [WebProtégé Command Line Tool](https://github.com/protegeproject/webprotege/releases/download/v4.0.0/webprotege-4.0.0-cli.jar).
 2. In a terminal, set the working directory to the location of the ```webprotege-cli.jar``` file that you just downloaded. For example, use ```cd YOUR_WEBPROTEGE_CLI_DOWNLOAD_FOLDER``` in a terminal. 
 3. Enter the following command into the terminal:
 
