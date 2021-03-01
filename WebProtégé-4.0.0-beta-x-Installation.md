@@ -1,1 +1,1 @@
-x
+This page describes how to install WebProtégé 4.0.0.  Please note that these instructions are for system administrators/managers that want to configure a local installation of WebProtégé.  We prefer that you use the Stanford hosted version of WebProtégé at http://webprotege.stanford.edu, however, we realize that this is not possible in all cases and so we make WebProtégé available for local installations.  The instructions that follow assume familiarity with basic system admin tasks such as creating directories, setting file permissions etc.
