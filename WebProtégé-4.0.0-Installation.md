@@ -18,7 +18,7 @@ This page describes how to install WebProtégé 4.0.0.  Please note that these i
 WebProtégé is a Java WebApp. The following software components need to be installed to run WebProtégé:
 
 - [Java 11](https://jdk.java.net/11/).
-- [Tomcat](https://tomcat.apache.org), or some other servlet container.  In the setup instructions that follow, we refer to "Tomcat" as the servlet container.  We require Tomcat 7, or higher.
+- [Tomcat](https://tomcat.apache.org), or some other servlet container.  In the setup instructions that follow, we refer to "Tomcat" as the servlet container.  We require Tomcat 7, 8 or 9. Tomcat 10 is not supported as Servlet 6.0 introduced many changes in package naming. 
 - [MongoDB](https://docs.mongodb.com/manual/installation/). 
 
 You can find installation and setup instructions for these components at their respective websites by following the links above.  You need to make sure that the MongoDB database server is running prior to performing the setup below.
